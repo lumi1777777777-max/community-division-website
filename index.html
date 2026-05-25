@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Division | FiveM RP Server</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #090b10;
+      color: #f5f7fb;
+      line-height: 1.6;
+    }
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background:
+        linear-gradient(rgba(9,11,16,.78), rgba(9,11,16,.9)),
+        url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero {
+      max-width: 900px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid #6ee7ff;
+      border-radius: 999px;
+      color: #6ee7ff;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    h1 {
+      font-size: clamp(40px, 8vw, 82px);
+      line-height: 1;
+      margin-bottom: 22px;
+      text-transform: uppercase;
+    }
+    .accent { color: #6ee7ff; }
+    .hero p {
+      font-size: 20px;
+      color: #d7dce8;
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #6ee7ff;
+      color: #071014;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: bold;
+      transition: .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(110,231,255,.25); }
+    section {
+      padding: 80px 20px;
+    }
+    .container {
+      max-width: 1150px;
+      margin: auto;
+    }
+    .section-title {
+      font-size: 38px;
+      margin-bottom: 18px;
+    }
+    .section-text {
+      color: #b9c0ce;
+      max-width: 800px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: #111722;
+      border: 1px solid #202a3a;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 18px 45px rgba(0,0,0,.25);
+    }
+    .card h3 {
+      color: #6ee7ff;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+    .card p, .card li {
+      color: #c7cedb;
+    }
+    ul { padding-left: 20px; }
+    .steps {
+      counter-reset: step;
+    }
+    .step {
+      position: relative;
+      padding-left: 62px;
+      margin-bottom: 26px;
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #6ee7ff;
+      color: #071014;
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+    }
+    .cta {
+      background: linear-gradient(135deg, #111722, #0c2530);
+      text-align: center;
+      border-top: 1px solid #202a3a;
+    }
+    footer {
+      padding: 28px 20px;
+      text-align: center;
+      color: #8d96a7;
+      background: #06070b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <span class="badge">Recruitments Open</span>
+      <h1>Community <span class="accent">Division</span></h1>
+      <p>Creating unforgettable city-wide events, immersive roleplay moments, and community experiences for a new GTA V FiveM RP server.</p>
+      <a href="https://discord.gg/Prxsp5WN" class="btn" target="_blank">Join Discord</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">What We Do</h2>
+      <p class="section-text">
+        The Community Division is responsible for keeping the city active, social, and alive through creative events, competitions, parties, and player engagement.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>City Events</h3>
+          <p>We create parties, car meets, concerts, weddings, tournaments, seasonal events, and community activities.</p>
+        </div>
+        <div class="card">
+          <h3>Player Interaction</h3>
+          <p>We bring players together and encourage roleplay that creates memorable moments across the city.</p>
+        </div>
+        <div class="card">
+          <h3>Community Growth</h3>
+          <p>We design engagement initiatives to increase player retention, activity, and overall server enjoyment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#0c1018;">
+    <div class="container">
+      <h2 class="section-title">What We’re Looking For</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Professional Members</h3>
+          <ul>
+            <li>Mature behavior</li>
+            <li>Respectful communication</li>
+            <li>Dependable activity</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Creative Minds</h3>
+          <ul>
+            <li>Unique event ideas</li>
+            <li>Community-driven mindset</li>
+            <li>Passion for roleplay</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Team Players</h3>
+          <ul>
+            <li>Work well with staff</li>
+            <li>Support players</li>
+            <li>Help events run smoothly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">How We Plan Events</h2>
+      <div class="steps">
+        <div class="step">
+          <h3>Create the Event Idea</h3>
+          <p>Choose the event type, theme, location, player capacity, rewards, and roleplay purpose.</p>
+        </div>
+        <div class="step">
+          <h3>Prepare the Location</h3>
+          <p>Set up the area, parking, decorations, music, staff positions, and security needs.</p>
+        </div>
+        <div class="step">
+          <h3>Announce the Event</h3>
+          <p>Post clear information in Discord and in-game channels with time, rules, location, and rewards.</p>
+        </div>
+        <div class="step">
+          <h3>Host Professionally</h3>
+          <p>Guide players, keep the event organized, solve issues quickly, and ensure everyone has fun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" class="cta">
+    <div class="container">
+      <h2 class="section-title">Become Part of the Community Division</h2>
+      <p class="section-text" style="margin-left:auto;margin-right:auto;">
+        Help bring the city together and create immersive experiences that make the server feel alive.
+      </p>
+      <a href="https://discord.gg/Prxsp5WN" class="btn" target="_blank">Join Our Discord</a>
+    </div>
+  </section>
+
+  <footer>
+    Community Division — Creating Experiences. Building Community. Bringing the City to Life.
+  </footer>
+</body>
+</html>
